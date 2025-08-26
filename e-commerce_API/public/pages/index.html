@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://kit.fontawesome.com/26e3814f56.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/public/style/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-commerce website | PULSE NOVA</title>
+</head>
+<body>
+    <div class="loader">
+        <img src="/image/loader.gif" alt="" class="loading-img">
+    </div>
+    <div class="header"></div>
+    <div class="banner">
+        <img src="/image/1.png" width="100%" alt="" class="slider">
+    </div>
+    <div class="categories">
+        <img src="/image/category.png" alt="" class="category-mainimg">
+        <div class="categoryy">
+        <img src="/image/gaming headphones.png" alt="" class="category-img">
+        <img src="/image/speakers.png" alt="" class="category-img">
+        <img src="/image/nakeband.png" alt="" class="category-img">
+        <img src="/image/makeup.png" alt="" class="category-img">
+        <img src="/image/smart watches.png" alt="" class="category-img">
+        <img src="/image/watches.png" alt="" class="category-img">
+        <img src="/image/headphones.png" alt="" class="category-img">
+        <img src="/image/airpods.png" alt="" class="category-img">
+        </div>
+    </div>
+
+    <div class="hot-deals">
+        <img src="/image/hotdeals.png" alt="" class="hotdeal">
+        <div class="product-card">
+            
+        </div>
+    </div>
+
+    <div class="gallery">
+        <img src="/image/gallery.png"  alt="" class="gallery-img1">
+    </div>
+
+    <div class="latest-products">
+        <img src="/image/new products.png" alt="" class="newproduct">
+        <div class="product-card">
+            
+        </div>
+    </div>
+
+    <div class="gallery"  style="margin-top: 32px;">
+        <img src="/image/gallery-2.png" alt="" style="box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;" class="gallery-img">
+        <img src="/image/mobile view.png" alt="" style="box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;" class="gallery-img-mobile">
+    </div>
+
+    <div class="choose-us">
+        <div class="boxs">
+            <div class="box">
+                <img src="/image/delivery-icon.png" alt="" class="box-icon">
+                <h2 class="box-title">Free delivery</h2>
+                <p class="boxp">you will get instant free delivery where ever you’re</p>
+            </div>
+            <div class="box">
+                <img src="/image/COD-icon.png" alt="" class="box-icon">
+                <h2 class="box-title">COD (cash on delivery)</h2>
+                <p class="boxp">you will get instant free delivery where ever you’re</p>
+            </div>
+            <div class="box">
+                <img src="/image/online-payment.png" alt="" class="box-icon">
+                <h2 class="box-title">online payments</h2>
+                <p class="boxp">you will get instant free delivery where ever you’re</p>
+            </div>
+            <div class="box">
+                <img src="/image/guarantee.png" alt="" class="box-icon">
+                <h2 class="box-title">100% guaranteed</h2>
+                <p class="boxp">you will get instant free delivery where ever you’re</p>
+            </div>
+        </div>
+        
+    </div>
+
+    
+
+    
+    
+
+
+    
+
+    <script>
+        const getHeader = async()=>{
+            let request = await fetch("/public/pages/header.html")
+            let response =  await request.text()
+            let header = document.querySelector(".header").innerHTML = response
+             const script = document.createElement("script");
+             script.src = "/public/javascript/header.js";
+             document.body.appendChild(script);
+        
+        }
+    
+        getHeader()
+    </script>
+
+
+    <script src="/public/javascript/main.js"></script>
+</body>
+</html>
